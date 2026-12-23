@@ -1,0 +1,9 @@
+Algorithm,Average Reward,Reward Std,Rescue Rate (%),Success Rate (%),Average Steps
+Value Iteration (Layout 0),127.07,72.2,87.3,82.8,20.7
+Value Iteration (Random Layouts),51.49,83.56,72.8,37.4,17.6
+Policy Iteration (Layout 0),124.26,74.82,86.3,81.0,20.3
+Policy Iteration (Random Layouts),54.55,84.72,73.5,38.8,17.8
+Monte Carlo Control,-13.82,20.47,56.3,2.0,35.5
+SARSA,23.33,49.82,67.1,33.6,32.2
+Q-Learning,33.23,56.08,67.1,46.2,30.3
+Linear FA Q-Learning,18.36,44.9,33.9,61.0,21.8
